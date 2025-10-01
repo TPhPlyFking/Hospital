@@ -24,3 +24,5 @@ The system is built around several core classes that represent real-world hospit
 1. Compile the program:
    ```bash
    g++ main.cpp -o hospital
+
+   https://chatgpt.com/?model=auto
