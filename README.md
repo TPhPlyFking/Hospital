@@ -18,7 +18,9 @@ The system is built around several core classes that represent real-world hospit
 - Appointment scheduling: patients can request and store appointments with doctors.  
 - Doctor management: doctors can view appointments assigned to them.  
 - Appointment updates: doctors can mark appointments as completed or canceled.  
-- Inheritance for patient types: supports both chronic and acute patients for realistic categorization.  
+- Inheritance for patient types: supports both chronic and acute patients for realistic categorization.
+
+   https://chatgpt.com/?model=auto
 
 ## 🛠️ How to Run
 1. Compile the program:
